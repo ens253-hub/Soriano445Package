@@ -1,0 +1,36 @@
+---
+title: "Packages"
+author: "JR Soriano"
+date: "2026-11-30"
+output: html_document
+---
+
+This Rmarkdown document includes the packages that will be used in the STA445Soriano package. It also includes a graph that represents weather phenomena over time from 1950 to 2019. 
+
+
+```{r setup, include = FALSE} 
+suppressPackageStartupMessages({
+  library(tidyverse, quietly = TRUE)
+  library(dplyr, quietly = TRUE) 
+  library(stringr, quietly = TRUE)
+  library(refinr, quietly = TRUE) 
+  library(lubridate, quietly = TRUE)
+  library(rvest, quietly = TRUE)
+  library(Soriano445Package, quietly = TRUE)
+  library(devtools, quietly = TRUE)
+library(roxygen2, quietly = TRUE)
+library(testthat, quietly = TRUE)
+library(usethis , quietly = TRUE)
+})
+``` 
+
+```{r}
+ggplot(Flagstaff_Weather, aes(x = Date, y = Precipitation)) +
+  geom_line(color = "blue") +
+  labs(title = "Daily Precipitation in Flagstaff, Arizona (1950-2019)",
+       x = "Date",
+       y = "Precipitation (inches)") +
+  theme_minimal()
+```
+
+usethis::use_testthat()
