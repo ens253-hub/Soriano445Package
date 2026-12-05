@@ -5,6 +5,9 @@
 #' The "Snowfall" column contains the average daily snowfall. Lastly, the "Max_Temp" column contains the maximum temperature
 #' on that day.
 #'
+#' @docType data
+#' @keywords datasets
+#' @name Flagstaff_Weather
 #' @format A data frame with 1719 observations and 4 variables
 #' \describe{
 #' \item{Date}{Date of the observation (YYYY-MM-DD)}
@@ -14,6 +17,4 @@
 #' }
 #'
 #' @source \url{https://www.ncei.noaa.gov/access/search/data-search}
-#'
-#'  "Flagstaff_Weather"
-
+"Flagstaff_Weather"
