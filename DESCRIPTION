@@ -1,11 +1,11 @@
 Package: Soriano445Package
 Type: Package
-Title: What the Package Does (Title Case)
+Title: 'FizzBuzz and Flagstaff Weather'
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "JR", "Soriano",
+      email = "ens253@nau.edu",
       role = c("aut", "cre")
     )
   )

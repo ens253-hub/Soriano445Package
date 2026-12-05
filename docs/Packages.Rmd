@@ -24,7 +24,12 @@ library(usethis , quietly = TRUE)
 })
 ``` 
 
+
+
 ```{r}
+
+library(Soriano445Package)
+
 ggplot(Flagstaff_Weather, aes(x = Date, y = Precipitation)) +
   geom_line(color = "blue") +
   labs(title = "Daily Precipitation in Flagstaff, Arizona (1950-2019)",
@@ -33,4 +38,4 @@ ggplot(Flagstaff_Weather, aes(x = Date, y = Precipitation)) +
   theme_minimal()
 ```
 
-usethis::use_testthat()
+
